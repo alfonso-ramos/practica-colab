@@ -85,12 +85,3 @@ proyecto-colab/
 3. Una vez aprobado, fusionaré tus cambios
 4. Tu nombre aparecerá en la lista de colaboradores
 
-## Preguntas Frecuentes
-
-**¿Puedo trabajar en más de un reto?**
-¡Claro! Solo asegúrate de crear una rama separada para cada reto.
-
-**¿Qué pasa si tengo problemas?**
-Abre un "Issue" en el repositorio y con gusto te ayudaré.
-
-¡Gracias por contribuir y feliz codificación! 🚀
