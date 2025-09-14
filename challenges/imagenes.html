@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto: Añadir Imágenes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <style>
+        .challenge-steps {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .step {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .step h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+        .step p, .step ul, .step pre {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        pre {
+            background: #f5f5f5;
+            padding: 1rem;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        code {
+            background: #f5f5f5;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .image-example {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            margin: 1rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Reto: Añadir Imágenes</h1>
+        <nav>
+            <a href="../index.html">← Volver al inicio</a>
+        </nav>
+    </header>
+
+    <main class="challenge-steps">
+        <div class="step">
+            <h2>Objetivo</h2>
+            <p>Añadir imágenes relevantes al proyecto y optimizarlas para la web.</p>
+        </div>
+
+        <div class="step">
+            <h3>Paso 1: Prepara tu entorno</h3>
+            <ol>
+                <li>Crea una nueva rama para este reto:
+                    <pre><code>git checkout -b feature/tu-nombre-imagenes</code></pre>
+                </li>
+                <li>Crea un directorio para las imágenes:
+                    <pre><code>mkdir -p images</code></pre>
+                </li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>Paso 2: Selecciona y prepara las imágenes</h3>
+            <ul>
+                <li>Elige imágenes relacionadas con el proyecto (puedes usar bancos de imágenes gratuitos como Unsplash o Pexels)</li>
+                <li>Las imágenes deben ser en formato JPG, PNG o WebP</li>
+                <li>Recomendado: redimensiona las imágenes a un tamaño adecuado (máx. 1200px de ancho)</li>
+                <li>Optimiza las imágenes para la web (puedes usar herramientas como TinyPNG o ImageOptim)</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <h3>Paso 3: Añade las imágenes al proyecto</h3>
+            <ol>
+                <li>Guarda las imágenes en la carpeta <code>images/</code></li>
+                <li>Agrega las imágenes a la página principal o crea una nueva sección</li>
+                <li>Asegúrate de incluir texto alternativo descriptivo</li>
+                <li>Ejemplo de código:
+                    <pre><code>&lt;figure&gt;
+    &lt;img src="images/tu-imagen.jpg" alt="Descripción de la imagen"&gt;
+    &lt;figcaption&gt;Pie de foto descriptivo&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
+                </li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <h3>Paso 4: Haz commit de tus cambios</h3>
+            <pre><code>git add images/
+git add index.html  # si modificaste el archivo principal
+git commit -m "[FEAT] Añade imágenes al proyecto"
+git push origin feature/tu-nombre-imagenes</code></pre>
+        </div>
+
+        <div class="step">
+            <h3>Buenas prácticas</h3>
+            <ul>
+                <li>Usa nombres descriptivos para los archivos (ej: <code>hero-image.jpg</code> en lugar de <code>IMG_1234.jpg</code>)</li>
+                <li>No subas imágenes mayores a 1MB</li>
+                <li>Considera usar el atributo <code>loading="lazy"</code> para imágenes que no están en la vista inicial</li>
+                <li>Para imágenes decorativas, usa un atributo <code>alt</code> vacío: <code>alt=""</code></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>Proyecto de Práctica de Git - Reto de Imágenes</p>
+    </footer>
+</body>
+</html>

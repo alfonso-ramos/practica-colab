@@ -1,0 +1,40 @@
+/* Main CSS file - Imports all other CSS files */
+
+/* Base styles and variables */
+@import 'base.css';
+
+/* Header styles */
+@import 'header.css';
+
+/* Challenges section */
+@import 'challenges.css';
+
+/* Collaborators section */
+@import 'collaborators.css';
+
+/* Footer styles */
+@import 'footer.css';
+
+/* Utility classes */
+.hidden {
+    display: none !important;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Responsive utilities */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+    
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+}

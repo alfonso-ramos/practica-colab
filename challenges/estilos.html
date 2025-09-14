@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto: Agregar Estilos - Proyecto Colaborativo Git</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <style>
+        .challenge-header {
+            background: linear-gradient(135deg, #3498db, #2c3e50);
+            color: white;
+            padding: 3rem 0;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        .challenge-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        
+        .challenge-steps {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin: 2rem 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .step {
+            background: white;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2.5rem;
+            position: relative;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .step-number {
+            position: absolute;
+            left: 1.5rem;
+            top: 1.5rem;
+            background: #3498db;
+            color: white;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        .step h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            padding-left: 2.5rem;
+        }
+        
+        .step p, .step ul, .step pre {
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .code-block, pre {
+            background: #f5f7fa;
+            border-radius: 6px;
+            padding: 1rem;
+            font-family: 'Courier New', monospace;
+            margin: 1rem 0;
+            overflow-x: auto;
+            border-left: 3px solid #3498db;
+        }
+        
+        code {
+            background: #f5f5f5;
+            padding: 0.2rem 0.4rem;
+            border-radius: 3px;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 0.9em;
+        }
+        
+        .tip-box {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .challenge-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: #3498db;
+            color: white;
+        }
+        
+        .btn-outline {
+            border: 1px solid #3498db;
+            color: #3498db;
+            background: white;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        @media (max-width: 768px) {
+            .challenge-container {
+                padding: 0 1rem;
+            }
+            
+            .challenge-steps {
+                padding: 1rem;
+            }
+            
+            .step {
+                padding: 1rem;
+            }
+            
+            .step-number {
+                left: 1rem;
+                top: 1rem;
+            }
+            
+            .step h3 {
+                padding-left: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="challenge-header">
+        <div class="challenge-container">
+            <h1>Reto: Agregar Estilos</h1>
+            <p>Aprende a personalizar el diseño de tu página personal</p>
+        </div>
+    </header>
+    <nav class="container">
+        <a href="../index.html" class="btn btn-outline">
+            <i class="fas fa-arrow-left"></i> Volver al inicio
+        </a>
+    </nav>
+
+    <main class="challenge-container">
+        <div class="challenge-steps">
+            <div class="step">
+                <span class="step-number">1</span>
+                <h2>Objetivo</h2>
+                <p>Crear una página personalizada en la carpeta <code>collaborators</code> y aplicar estilos CSS personalizados para mejorar su apariencia visual.</p>
+                
+                <div class="tip-box">
+                    <strong>💡 Importante:</strong> No modifiques los archivos existentes. Crea tu propia página siguiendo las instrucciones.
+                </div>
+            </div>
+
+        <div class="step">
+            <span class="step-number">2</span>
+            <h3>Prepara tu entorno</h3>
+            <p>Sigue estos pasos para comenzar:</p>
+            
+            <ol>
+                <li><strong>Crea una rama nueva</strong> para trabajar en este reto:
+                    <div class="code-block">
+                        git checkout -b feature/tu-usuario-estilos
+                    </div>
+                </li>
+                <li><strong>Crea tu archivo personal</strong> en la carpeta <code>collaborators</code>:
+                    <div class="code-block">
+                        # En Linux/Mac<br>
+                        cp template.html collaborators/tu-usuario.html
+                        
+                        # O en Windows<br>
+                        copy template.html collaborators\tu-usuario.html
+                    </div>
+                </li>
+                <li><strong>Edita el archivo</strong> y personaliza el título y contenido.</li>
+            </ol>
+            
+            <div class="tip-box">
+                <strong>📌 Nota:</strong> Reemplaza <code>tu-usuario</code> con tu nombre de usuario o nombre real.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">3</span>
+            <h3>Personaliza los estilos</h3>
+            <p>Edita tu archivo HTML y agrega estilos personalizados dentro de la etiqueta <code>&lt;style&gt;</code> en el <code>&lt;head&gt;</code>:</p>
+            
+            <div class="code-block">
+                &lt;style&gt;
+                    /* Cambia los colores principales */
+                    :root {
+                        --primary-color: #3498db;  /* Azul principal */
+                        --secondary-color: #2ecc71; /* Verde */
+                        --accent-color: #e74c3c;   /* Rojo */
+                    }
+                    
+                    /* Personaliza el encabezado */
+                    header {
+                        background: linear-gradient(135deg, var(--primary-color), #2c3e50);
+                        padding: 4rem 0;
+                        text-align: center;
+                        color: white;
+                    }
+                    
+                    /* Estilos para las tarjetas */
+                    .challenge {
+                        background: white;
+                        border-radius: 8px;
+                        padding: 1.5rem;
+                        margin-bottom: 2rem;
+                        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                        transition: transform 0.3s ease;
+                    }
+                    
+                    .challenge:hover {
+                        transform: translateY(-5px);
+                    }
+                &lt;/style&gt;
+            </div>
+            
+            <div class="tip-box">
+                <strong>💡 Sugerencia:</strong> Usa variables CSS para mantener la consistencia de colores en toda tu página.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">4</span>
+            <h3>Haz tu página responsiva</h3>
+            <p>Asegúrate de que tu página se vea bien en todos los dispositivos añadiendo media queries:</p>
+            
+            <div class="code-block">
+                /* Estilos para móviles */
+                @media (max-width: 768px) {
+                    body {
+                        padding: 0 1rem;
+                    }
+                    
+                    h1 {
+                        font-size: 1.8rem;
+                    }
+                    
+                    .challenge {
+                        padding: 1rem;
+                    }
+                }
+                
+                /* Estilos para tablets */
+                @media (min-width: 769px) and (max-width: 1024px) {
+                    .container {
+                        max-width: 90%;
+                        margin: 0 auto;
+                    }
+                }
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-number">5</span>
+            <h3>Sube tus cambios</h3>
+            <p>Cuando hayas terminado, sigue estos pasos para compartir tu trabajo:</p>
+            
+            <ol>
+                <li><strong>Prepara tus cambios</strong>:
+                    <div class="code-block">
+                        # Añade tu nuevo archivo<br>
+                        git add collaborators/tu-usuario.html
+                        
+                        # O añade todos los cambios<br>
+                        git add .
+                    </div>
+                </li>
+                <li><strong>Haz commit</strong> con un mensaje descriptivo:
+                    <div class="code-block">
+                        git commit -m "[FEAT] Agrega mi página personal con estilos"
+                    </div>
+                </li>
+                <li><strong>Sube tus cambios</strong> a tu repositorio:
+                    <div class="code-block">
+                        git push -u origin feature/tu-usuario-estilos
+                    </div>
+                </li>
+                <li><strong>Crea un Pull Request</strong> en GitHub para que tus cambios sean revisados.</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <span class="step-number">6</span>
+            <h3>Recursos y consejos</h3>
+            
+            <div class="tip-box">
+                <h4>📚 Recursos útiles:</h4>
+                <ul>
+                    <li><a href="https://developer.mozilla.org/es/docs/Web/CSS" target="_blank">Documentación de CSS en MDN</a></li>
+                    <li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks para trucos y ejemplos</a></li>
+                    <li><a href="https://flexboxfroggy.com/" target="_blank">Flexbox Froggy para aprender Flexbox</a></li>
+                </ul>
+            </div>
+            
+            <h4>💡 Consejos para un buen diseño:</h4>
+            <ul>
+                <li>Usa un esquema de colores consistente</li>
+                <li>Mantén un buen contraste para mejor legibilidad</li>
+                <li>Usa márgenes y rellenos consistentes</li>
+                <li>Prueba tu diseño en diferentes tamaños de pantalla</li>
+            </ul>
+            
+            <div class="challenge-actions">
+                <a href="../collaborators/ejemplo.html" class="btn btn-primary">
+                    <i class="fas fa-eye"></i> Ver ejemplo
+                </a>
+                <a href="../template.html" download class="btn btn-outline">
+                    <i class="fas fa-download"></i> Descargar plantilla
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container">
+        <p>Proyecto de Práctica de Git - Reto de Estilos</p>
+        <p>
+            <a href="../index.html">Inicio</a> | 
+            <a href="../challenges/estilos.html">Estilos</a> | 
+            <a href="../challenges/imagenes.html">Imágenes</a> | 
+            <a href="../challenges/footer.html">Footer</a>
+        </p>
+    </footer>
+    
+    <script>
+        // Añade la clase 'js' al elemento html si JavaScript está habilitado
+        document.documentElement.classList.remove('no-js');
+        document.documentElement.classList.add('js');
+    </script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <h1>Proyecto Colaborativo Git</h1>
+        <p class="subtitle">Aprende Git colaborando en este proyecto</p>
+    </header>
+    
+    <main>
+        <section class="welcome-section">
+            <h2>¡Bienvenido!</h2>
+            <p>Este proyecto está diseñado para que practiques el flujo de trabajo colaborativo con Git y GitHub. Cada colaborador tendrá su propia página donde podrá mostrar sus soluciones a los retos propuestos.</p>
+            <div class="cta-buttons">
+                <a href="#challenges" class="btn primary">Ver Retos</a>
+                <a href="#how-to" class="btn secondary">¿Cómo empezar?</a>
+            </div>
+        </section>
+
+        <section id="how-to" class="how-to-section">
+            <h2>¿Cómo Participar?</h2>
+            <ol class="steps">
+                <li>Haz un fork de este repositorio</li>
+                <li>Crea una nueva rama con tu nombre de usuario</li>
+                <li>Crea tu página personal en la carpeta <code>collaborators</code> (usa <a href="template.html" download>esta plantilla</a>)</li>
+                <li>Completa los retos en tu página</li>
+                <li>Envía un Pull Request con tus cambios</li>
+            </ol>
+        </section>
+
+        <section id="challenges">
+            <div class="challenges-section">
+                <h2>Retos Disponibles</h2>
+                <p>Elige un reto para comenzar a contribuir al proyecto:</p>
+                
+                <div class="challenges-grid">
+                    <div class="challenge-card">
+                        <h3>1. Agregar Estilos</h3>
+                        <p>Mejora la apariencia visual del sitio.</p>
+                        <a href="challenges/estilos.html" class="btn">Ver detalles →</a>
+                    </div>
+                    <div class="challenge-card">
+                        <h3>2. Añadir Imágenes</h3>
+                        <p>Incorpora imágenes optimizadas al proyecto.</p>
+                        <a href="challenges/imagenes.html" class="btn">Ver detalles →</a>
+                    </div>
+                    <div class="challenge-card">
+                        <h3>3. Mejorar el Footer</h3>
+                        <p>Diseña un pie de página con información de contacto.</p>
+                        <a href="challenges/footer.html" class="btn">Ver detalles →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="collaborators" class="collaborators-section">
+            <div class="container">
+                <h2>Colaboradores</h2>
+                <p>Conoce a los colaboradores que ya están participando en el proyecto. Busca por nombre para encontrar a alguien específico.</p>
+                
+                <div class="search-container">
+                    <input type="search" id="search-collaborators" placeholder="Buscar colaboradores..." aria-label="Buscar colaboradores">
+                </div>
+                
+                <div class="collaborators-grid" id="collaborators-grid">
+                    <!-- Los colaboradores se cargarán dinámicamente con JavaScript -->
+                    <div class="loading">Cargando colaboradores...</div>
+                </div>
+                
+                <div class="cta">
+                    <a href="challenges/estilos.html" class="btn primary">
+                        <i class="fas fa-plus"></i> Crear mi página
+                    </a>
+                    <p class="hint">¿Listo para unirte? Haz clic arriba para comenzar con el primer reto.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Proyecto Colaborativo</h3>
+                    <p>Una iniciativa para aprender Git y GitHub de manera práctica.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces rápidos</h3>
+                    <ul>
+                        <li><a href="challenges/estilos.html">Reto 1: Estilos</a></li>
+                        <li><a href="challenges/imagenes.html">Reto 2: Imágenes</a></li>
+                        <li><a href="challenges/footer.html">Reto 3: Footer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>¿Cómo contribuir?</h3>
+                    <p>Revisa la <a href="CONTRIBUTING.md">guía de contribución</a> para comenzar.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Proyecto Colaborativo</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
